@@ -1,0 +1,3 @@
+[submodule "lafs-api"]
+	path = lafs-api
+	url = https://github.com/edgarpena74/full-stack-cloud-migration.git
